@@ -22,3 +22,4 @@
 ## Официальные профили
 
 [X — @nordicdevs_vpn](https://x.com/nordicdevs_vpn) · [Instagram — @nordicdevs](https://www.instagram.com/nordicdevs/)
+ · [Bluesky — @nordicvpn.bsky.social](https://bsky.app/profile/nordicvpn.bsky.social)
