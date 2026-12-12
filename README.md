@@ -21,4 +21,4 @@
 
 ## Официальные профили
 
-[X — @nordicdevs_vpn](https://x.com/nordicdevs_vpn) · [Instagram — @nordicdevs](https://www.instagram.com/nordicdevs/) · [Bluesky — @nordicvpn.bsky.social](https://bsky.app/profile/nordicvpn.bsky.social) · [YouTube — @nordicdevs_vpn](https://www.youtube.com/@nordicdevs_vpn)
+[X — @nordicdevs_vpn](https://x.com/nordicdevs_vpn) · [Instagram — @nordicdevs](https://www.instagram.com/nordicdevs/) · [Threads — @nordicdevs](https://www.threads.com/@nordicdevs) · [Bluesky — @nordicvpn.bsky.social](https://bsky.app/profile/nordicvpn.bsky.social) · [YouTube — @nordicdevs_vpn](https://www.youtube.com/@nordicdevs_vpn)
