@@ -17,3 +17,8 @@
 Исправление к данным можно предложить через Issues в соответствующем репозитории. Уязвимости принимаем по [правилам сообщения о безопасности](https://github.com/NordicVPN/open-data/security/policy).
 
 [О сервисе](https://nordic-devs.com/about/) · [Открытые данные](https://nordic-devs.com/data/) · [Справочник клиентов](https://nordic-devs.com/clients/) · [Политика приватности](https://nordic-devs.com/blog/privacy/)
+
+
+## Официальные профили
+
+[X — @nordicdevs_vpn](https://x.com/nordicdevs_vpn) · [Instagram — @nordicdevs](https://www.instagram.com/nordicdevs/)
