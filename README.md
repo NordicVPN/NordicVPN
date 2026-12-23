@@ -1,6 +1,6 @@
 # Nordic VPN
 
-Официальный GitHub [Nordic VPN](https://nordic-devs.com/). Здесь публикуются открытые данные, проверенные адреса загрузок VPN-клиентов и сценарии ручного тестирования приложений.
+Официальный GitHub [Nordic VPN](https://nordic-vpn.com/). Здесь публикуются открытые данные, проверенные адреса загрузок VPN-клиентов и сценарии ручного тестирования приложений.
 
 | Материал | Для чего нужен | Версии |
 | --- | --- | --- |
@@ -16,7 +16,7 @@
 
 Исправление к данным можно предложить через Issues в соответствующем репозитории. Уязвимости принимаем по [правилам сообщения о безопасности](https://github.com/NordicVPN/open-data/security/policy).
 
-[О сервисе](https://nordic-devs.com/about/) · [Открытые данные](https://nordic-devs.com/data/) · [Справочник клиентов](https://nordic-devs.com/clients/) · [Политика приватности](https://nordic-devs.com/blog/privacy/)
+[О сервисе](https://nordic-vpn.com/about/) · [Открытые данные](https://nordic-vpn.com/data/) · [Справочник клиентов](https://nordic-vpn.com/clients/) · [Политика приватности](https://nordic-vpn.com/blog/privacy/)
 
 
 ## Официальные профили
